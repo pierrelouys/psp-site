@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"><channel>
+<title>Your PSP Radio</title>
+<link>https://pierrelouys.github.io/psp-site/</link>
+<description>Music from your PSP website</description>
+<item>
+<title>Sample audio</title>
+<guid>https://pierrelouys.github.io/psp-site/song.mp3</guid>
+<pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+<enclosure url="https://pierrelouys.github.io/psp-site/song.mp3" length="35073" type="audio/mpeg"/>
+</item>
+</channel></rss>

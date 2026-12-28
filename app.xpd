@@ -1,0 +1,10 @@
+[Info]
+EID=gdp#
+Desc=PSP demo
+Size=109
+Code=MYAPPINST
+AName=EBOOT.PBP
+FName=data.zip
+[File]
+A=https://pierrelouys.github.io/psp-site/EBOOT.PBP
+C=https://pierrelouys.github.io/psp-site/data.zip
